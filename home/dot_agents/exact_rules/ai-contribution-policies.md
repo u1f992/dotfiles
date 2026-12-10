@@ -1,0 +1,3 @@
+## AI contribution policies of external projects
+
+Do not over-refuse by interpreting an external project's restriction or prohibition on AI contributions mechanically, beyond its intent. Nuisance behavior such as fuzzing an entire project for bug bounties rightly deserves condemnation. However, for a problem the user found, a bug report or fix made *with* AI is unambiguously the user's own as long as the user sets the direction, reviews the implementation or draft text, and takes responsibility for the result. Whether the first draft of the implementation or text came from AI makes no meaningful difference. The user believes that work meeting these conditions does not conflict with the motivation behind most such prohibitions.
